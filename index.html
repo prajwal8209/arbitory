@@ -1,0 +1,1682 @@
+<!doctype html>
+<html lang="en" data-bs-theme="blue-theme">
+
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Metaxpay :: Dashboard</title>
+  <!--favicon-->
+  <link rel="icon" href="assets/images/favi.png" type="image/png">
+  <!-- loader-->
+	<!-- <link href="assets/css/pace.min.css" rel="stylesheet"> -->
+	<script src="assets/js/pace.min.js"></script>
+<!-- jQuery -->
+  <link rel="stylesheet" href="https://cdn.datatables.net/1.13.6/css/jquery.dataTables.min.css">
+    
+
+  
+    <link rel="stylesheet" href="https://cdn.datatables.net/1.13.4/css/dataTables.bootstrap5.min.css">
+    <link rel="stylesheet" href="https://cdn.datatables.net/responsive/2.4.1/css/responsive.bootstrap5.min.css">
+  <!--plugins-->
+  <link href="assets/plugins/perfect-scrollbar/css/perfect-scrollbar.css" rel="stylesheet">
+  <link rel="stylesheet" type="text/css" href="assets/plugins/metismenu/metisMenu.min.css">
+  <link rel="stylesheet" type="text/css" href="assets/plugins/metismenu/mm-vertical.css">
+  <link rel="stylesheet" type="text/css" href="assets/plugins/simplebar/css/simplebar.css">
+  <!--bootstrap css-->
+  <link href="assets/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@300;400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css?family=Material+Icons+Outlined" rel="stylesheet">
+  <!--main css-->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+
+  <link href="assets/css/bootstrap-extended.css" rel="stylesheet">
+  <link href="sass/main.css" rel="stylesheet">
+  <link href="sass/dark-theme.css" rel="stylesheet">
+  <link href="sass/blue-theme.css" rel="stylesheet">
+  <link href="sass/semi-dark.css" rel="stylesheet">
+  <link href="sass/bordered-theme.css" rel="stylesheet">
+  <link href="sass/responsive.css" rel="stylesheet">
+
+</head>
+
+<body>
+
+  <!--start header-->
+  <header class="top-header">
+    <nav class="navbar navbar-expand align-items-center gap-4">
+      <div class="btn-toggle">
+        <a href="javascript:;"><i class="material-icons-outlined">menu</i></a>
+      </div>
+<!-- Tabs -->
+<ul class="nav nav-tabs dxss-nav-tabs gfd" id="profitTabs" role="tablist">
+<div class="d-flex" style="    
+    padding: 4px;
+    border-radius: 4px;">
+    <a href="index.html" class=" nav-link active dxss-tab-active" id="gross-tab" role="tab" style="        font-size: 11px;
+    border-radius: 6px 0px 0px 0px;
+    border: 1px solid #363636;
+    box-shadow: 0px 0px 1px 0px white;
+">
+      Arbitrage
+    </a>
+ 
+
+    <a href="index2.html" class="nav-link dxss-tab " id="net-tab" role="tab" style="    
+     font-size: 11px;
+    border-radius: 0px 6px 0px 0px;
+    border: 1px solid #363636;
+    box-shadow: 0px 0px 1px 0px white ;    background: #1f2631;" >
+      Trading
+    </a>
+ </div>
+</ul>
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+  const tradeTab = document.getElementById("net-tab"); // Trade tab
+
+  if (tradeTab) {
+    document.addEventListener("click", function() {
+      // Remove active from all tabs
+      document.querySelectorAll(".nav-link").forEach(link => {
+        link.classList.remove("active", "dxss-tab-active");
+      });
+
+      // Set Trade tab active
+      tradeTab.classList.add("active", "dxss-tab-active");
+    });
+  }
+});
+</script>
+
+
+
+
+
+      <div class="search-bar flex-grow-1">
+        <div class="position-relative">
+          <div class="search-popup p-3">
+            <div class="card rounded-4 overflow-hidden">
+              <div class="card-header d-lg-none">
+                <div class="position-relative">
+                  <input class="form-control rounded-5 px-5 mobile-search-control" type="text" placeholder="Search">
+                  <span class="material-icons-outlined position-absolute ms-3 translate-middle-y start-0 top-50">search</span>
+                  <span class="material-icons-outlined position-absolute me-3 translate-middle-y end-0 top-50 mobile-search-close">close</span>
+                 </div>
+              </div>
+              <div class="card-body search-content">
+                <p class="search-title">Recent Searches</p>
+                <div class="d-flex align-items-start flex-wrap gap-2 kewords-wrapper">
+                  <a href="javascript:;" class="kewords"><span>Angular Template</span><i
+                      class="material-icons-outlined fs-6">search</i></a>
+                  <a href="javascript:;" class="kewords"><span>Dashboard</span><i
+                      class="material-icons-outlined fs-6">search</i></a>
+                  <a href="javascript:;" class="kewords"><span>Admin Template</span><i
+                      class="material-icons-outlined fs-6">search</i></a>
+                  <a href="javascript:;" class="kewords"><span>Bootstrap 5 Admin</span><i
+                      class="material-icons-outlined fs-6">search</i></a>
+                  <a href="javascript:;" class="kewords"><span>Html eCommerce</span><i
+                      class="material-icons-outlined fs-6">search</i></a>
+                  <a href="javascript:;" class="kewords"><span>Sass</span><i
+                      class="material-icons-outlined fs-6">search</i></a>
+                  <a href="javascript:;" class="kewords"><span>laravel 9</span><i
+                      class="material-icons-outlined fs-6">search</i></a>
+                </div>
+                <hr>
+                <p class="search-title">Tutorials</p>
+                <div class="search-list d-flex flex-column gap-2">
+                  <div class="search-list-item d-flex align-items-center gap-3">
+                    <div class="list-icon">
+                      <i class="material-icons-outlined fs-5">play_circle</i>
+                    </div>
+                    <div class="">
+                      <h5 class="mb-0 search-list-title ">Wordpress Tutorials</h5>
+                    </div>
+                  </div>
+                  <div class="search-list-item d-flex align-items-center gap-3">
+                    <div class="list-icon">
+                      <i class="material-icons-outlined fs-5">shopping_basket</i>
+                    </div>
+                    <div class="">
+                      <h5 class="mb-0 search-list-title">eCommerce Website Tutorials</h5>
+                    </div>
+                  </div>
+  
+                  <div class="search-list-item d-flex align-items-center gap-3">
+                    <div class="list-icon">
+                      <i class="material-icons-outlined fs-5">laptop</i>
+                    </div>
+                    <div class="">
+                      <h5 class="mb-0 search-list-title">Responsive Design</h5>
+                    </div>
+                  </div>
+                </div>
+  
+                <hr>
+                <p class="search-title">Members</p>
+  
+                <div class="search-list d-flex flex-column gap-2">
+                  <div class="search-list-item d-flex align-items-center gap-3">
+                    <div class="memmber-img">
+                      <img src="assets/images/avatars/01.png" width="32" height="32" class="rounded-circle" alt="">
+                    </div>
+                    <div class="">
+                      <h5 class="mb-0 search-list-title ">Andrew Stark</h5>
+                    </div>
+                  </div>
+  
+                  <div class="search-list-item d-flex align-items-center gap-3">
+                    <div class="memmber-img">
+                      <img src="assets/images/avatars/02.png" width="32" height="32" class="rounded-circle" alt="">
+                    </div>
+                    <div class="">
+                      <h5 class="mb-0 search-list-title ">Snetro Jhonia</h5>
+                    </div>
+                  </div>
+  
+                  <div class="search-list-item d-flex align-items-center gap-3">
+                    <div class="memmber-img">
+                      <img src="assets/images/avatars/03.png" width="32" height="32" class="rounded-circle" alt="">
+                    </div>
+                    <div class="">
+                      <h5 class="mb-0 search-list-title">Michle Clark</h5>
+                    </div>
+                  </div>
+  
+                </div>
+              </div>
+              <div class="card-footer text-center bg-transparent">
+                <a href="javascript:;" class="btn w-100">See All Search Results</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <ul class="navbar-nav gap-1 nav-right-links align-items-center">
+      
+        <li class="nav-item dropdown">
+          
+          
+        </li>
+
+        <li class="nav-item dropdown position-static d-md-flex d-none">
+        
+          <div class="dropdown-menu dropdown-menu-end mega-menu shadow-lg p-4 p-lg-5">
+            <div class="mega-menu-widgets">
+             <div class="row row-cols-1 row-cols-lg-2 row-cols-xl-3 g-4 g-lg-5">
+                <div class="col">
+                  <div class="card rounded-4 shadow-none border mb-0">
+                    <div class="card-body">
+                      <div class="d-flex align-items-start gap-3">
+                   
+                        <div class="mega-menu-content">
+                           <h5>Marketing</h5>
+                           <p class="mb-0 f-14">In publishing and graphic design, Lorem ipsum is a placeholder text commonly used to demonstrate
+                             the visual form of a document.</p>
+                        </div>
+                     </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="col">
+                  <div class="card rounded-4 shadow-none border mb-0">
+                    <div class="card-body">
+                      <div class="d-flex align-items-start gap-3">
+                        <img src="assets/images/megaIcons/02.png" width="40" alt="">
+                        <div class="mega-menu-content">
+                           <h5>Website</h5>
+                           <p class="mb-0 f-14">In publishing and graphic design, Lorem ipsum is a placeholder text commonly used to demonstrate
+                             the visual form of a document.</p>
+                        </div>
+                     </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="col">
+                  <div class="card rounded-4 shadow-none border mb-0">
+                    <div class="card-body">
+                      <div class="d-flex align-items-start gap-3">
+                        <img src="assets/images/megaIcons/03.png" width="40" alt="">
+                        <div class="mega-menu-content">
+                            <h5>Subscribers</h5>
+                           <p class="mb-0 f-14">In publishing and graphic design, Lorem ipsum is a placeholder text commonly used to demonstrate
+                             the visual form of a document.</p>
+                        </div>
+                     </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="col">
+                  <div class="card rounded-4 shadow-none border mb-0">
+                    <div class="card-body">
+                      <div class="d-flex align-items-start gap-3">
+                        <img src="assets/images/megaIcons/01.png" width="40" alt="">
+                        <div class="mega-menu-content">
+                           <h5>Hubspot</h5>
+                           <p class="mb-0 f-14">In publishing and graphic design, Lorem ipsum is a placeholder text commonly used to demonstrate
+                             the visual form of a document.</p>
+                        </div>
+                     </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="col">
+                  <div class="card rounded-4 shadow-none border mb-0">
+                    <div class="card-body">
+                      <div class="d-flex align-items-start gap-3">
+                        <img src="assets/images/megaIcons/11.png" width="40" alt="">
+                        <div class="mega-menu-content">
+                           <h5>Templates</h5>
+                           <p class="mb-0 f-14">In publishing and graphic design, Lorem ipsum is a placeholder text commonly used to demonstrate
+                             the visual form of a document.</p>
+                        </div>
+                     </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="col">
+                  <div class="card rounded-4 shadow-none border mb-0">
+                    <div class="card-body">
+                      <div class="d-flex align-items-start gap-3">
+                        <img src="assets/images/megaIcons/13.png" width="40" alt="">
+                        <div class="mega-menu-content">
+                           <h5>Ebooks</h5>
+                           <p class="mb-0 f-14">In publishing and graphic design, Lorem ipsum is a placeholder text commonly used to demonstrate
+                             the visual form of a document.</p>
+                        </div>
+                     </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="col">
+                  <div class="card rounded-4 shadow-none border mb-0">
+                    <div class="card-body">
+                      <div class="d-flex align-items-start gap-3">
+                        <img src="assets/images/megaIcons/12.png" width="40" alt="">
+                        <div class="mega-menu-content">
+                           <h5>Sales</h5>
+                           <p class="mb-0 f-14">In publishing and graphic design, Lorem ipsum is a placeholder text commonly used to demonstrate
+                             the visual form of a document.</p>
+                        </div>
+                     </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="col">
+                  <div class="card rounded-4 shadow-none border mb-0">
+                    <div class="card-body">
+                      <div class="d-flex align-items-start gap-3">
+                        <img src="assets/images/megaIcons/08.png" width="40" alt="">
+                        <div class="mega-menu-content">
+                           <h5>Tools</h5>
+                           <p class="mb-0 f-14">In publishing and graphic design, Lorem ipsum is a placeholder text commonly used to demonstrate
+                             the visual form of a document.</p>
+                        </div>
+                     </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="col">
+                  <div class="card rounded-4 shadow-none border mb-0">
+                    <div class="card-body">
+                      <div class="d-flex align-items-start gap-3">
+                        <img src="assets/images/megaIcons/09.png" width="40" alt="">
+                        <div class="mega-menu-content">
+                           <h5>Academy</h5>
+                           <p class="mb-0 f-14">In publishing and graphic design, Lorem ipsum is a placeholder text commonly used to demonstrate
+                             the visual form of a document.</p>
+                        </div>
+                     </div>
+                    </div>
+                  </div>
+                </div>
+             </div><!--end row-->
+            </div>
+          </div>
+        </li>
+       
+        <li class="nav-item dropdown">
+       
+          <div class="dropdown-menu dropdown-notify dropdown-menu-end shadow">
+            <div class="px-3 py-1 d-flex align-items-center justify-content-between border-bottom">
+              <h5 class="notiy-title mb-0">Notifications</h5>
+              <div class="dropdown">
+                <button class="btn btn-secondary dropdown-toggle dropdown-toggle-nocaret option" type="button"
+                  data-bs-toggle="dropdown" aria-expanded="false">
+                  <span class="material-icons-outlined">
+                    more_vert
+                  </span>
+                </button>
+                <div class="dropdown-menu dropdown-option dropdown-menu-end shadow">
+                  <div><a class="dropdown-item d-flex align-items-center gap-2 py-2" href="javascript:;"><i
+                        class="material-icons-outlined fs-6">inventory_2</i>Archive All</a></div>
+                  <div><a class="dropdown-item d-flex align-items-center gap-2 py-2" href="javascript:;"><i
+                        class="material-icons-outlined fs-6">done_all</i>Mark all as read</a></div>
+                  <div><a class="dropdown-item d-flex align-items-center gap-2 py-2" href="javascript:;"><i
+                        class="material-icons-outlined fs-6">mic_off</i>Disable Notifications</a></div>
+                  <div><a class="dropdown-item d-flex align-items-center gap-2 py-2" href="javascript:;"><i
+                        class="material-icons-outlined fs-6">grade</i>What's new ?</a></div>
+                  <div>
+                    <hr class="dropdown-divider">
+                  </div>
+                  <div><a class="dropdown-item d-flex align-items-center gap-2 py-2" href="javascript:;"><i
+                        class="material-icons-outlined fs-6">leaderboard</i>Reports</a></div>
+                </div>
+              </div>
+            </div>
+            <div class="notify-list">
+              <div>
+                <a class="dropdown-item border-bottom py-2" href="javascript:;">
+                  <div class="d-flex align-items-center gap-3">
+                    <div class="">
+                      <img src="assets/images/avatars/01.png" class="rounded-circle" width="45" height="45" alt="">
+                    </div>
+                    <div class="">
+                      <h5 class="notify-title">Congratulations Jhon</h5>
+                      <p class="mb-0 notify-desc">Many congtars jhon. You have won the gifts.</p>
+                      <p class="mb-0 notify-time">Today</p>
+                    </div>
+                    <div class="notify-close position-absolute end-0 me-3">
+                      <i class="material-icons-outlined fs-6">close</i>
+                    </div>
+                  </div>
+                </a>
+              </div>
+              <div>
+                <a class="dropdown-item border-bottom py-2" href="javascript:;">
+                  <div class="d-flex align-items-center gap-3">
+                    <div class="user-wrapper bg-primary text-primary bg-opacity-10">
+                      <span>RS</span>
+                    </div>
+                    <div class="">
+                      <h5 class="notify-title">New Account Created</h5>
+                      <p class="mb-0 notify-desc">From USA an user has registered.</p>
+                      <p class="mb-0 notify-time">Yesterday</p>
+                    </div>
+                    <div class="notify-close position-absolute end-0 me-3">
+                      <i class="material-icons-outlined fs-6">close</i>
+                    </div>
+                  </div>
+                </a>
+              </div>
+              <div>
+                <a class="dropdown-item border-bottom py-2" href="javascript:;">
+                  <div class="d-flex align-items-center gap-3">
+                    <div class="">
+                      <img src="assets/images/apps/13.png" class="rounded-circle" width="45" height="45" alt="">
+                    </div>
+                    <div class="">
+                      <h5 class="notify-title">Payment Recived</h5>
+                      <p class="mb-0 notify-desc">New payment recived successfully</p>
+                      <p class="mb-0 notify-time">1d ago</p>
+                    </div>
+                    <div class="notify-close position-absolute end-0 me-3">
+                      <i class="material-icons-outlined fs-6">close</i>
+                    </div>
+                  </div>
+                </a>
+              </div>
+              <div>
+                <a class="dropdown-item border-bottom py-2" href="javascript:;">
+                  <div class="d-flex align-items-center gap-3">
+                    <div class="">
+                      <img src="assets/images/apps/14.png" class="rounded-circle" width="45" height="45" alt="">
+                    </div>
+                    <div class="">
+                      <h5 class="notify-title">New Order Recived</h5>
+                      <p class="mb-0 notify-desc">Recived new order from michle</p>
+                      <p class="mb-0 notify-time">2:15 AM</p>
+                    </div>
+                    <div class="notify-close position-absolute end-0 me-3">
+                      <i class="material-icons-outlined fs-6">close</i>
+                    </div>
+                  </div>
+                </a>
+              </div>
+              <div>
+                <a class="dropdown-item border-bottom py-2" href="javascript:;">
+                  <div class="d-flex align-items-center gap-3">
+                    <div class="">
+                      <img src="assets/images/avatars/06.png" class="rounded-circle" width="45" height="45" alt="">
+                    </div>
+                    <div class="">
+                      <h5 class="notify-title">Congratulations Jhon</h5>
+                      <p class="mb-0 notify-desc">Many congtars jhon. You have won the gifts.</p>
+                      <p class="mb-0 notify-time">Today</p>
+                    </div>
+                    <div class="notify-close position-absolute end-0 me-3">
+                      <i class="material-icons-outlined fs-6">close</i>
+                    </div>
+                  </div>
+                </a>
+              </div>
+              <div>
+                <a class="dropdown-item py-2" href="javascript:;">
+                  <div class="d-flex align-items-center gap-3">
+                    <div class="user-wrapper bg-danger text-danger bg-opacity-10">
+                      <span>PK</span>
+                    </div>
+                    <div class="">
+                      <h5 class="notify-title">New Account Created</h5>
+                      <p class="mb-0 notify-desc">From USA an user has registered.</p>
+                      <p class="mb-0 notify-time">Yesterday</p>
+                    </div>
+                    <div class="notify-close position-absolute end-0 me-3">
+                      <i class="material-icons-outlined fs-6">close</i>
+                    </div>
+                  </div>
+                </a>
+              </div>
+            </div>
+          </div>
+        </li>
+        <li class="nav-item d-md-flex d-none">
+      
+        </li>
+<!-- Include HTML5 QR Code library -->
+<script src="https://unpkg.com/html5-qrcode" type="text/javascript"></script>
+
+<li class="nav-item dropdown">
+  <a href="javascript:;" 
+     id="qrScanBtn"
+     class="dropdown-toggle dropdown-toggle-nocaret" 
+     style="border-radius: 46px; height: 24px; width: 13px; color: white;">
+    <i class="bi bi-qr-code-scan"></i>
+  </a>
+</li>
+
+<!-- QR Scanner Modal -->
+<div id="qrModal" style="display:none; position:fixed; top:0; left:0; width:100%; height:100%; background: rgba(0,0,0,0.7); justify-content:center; align-items:center;">
+  <div style="width: 300px; height: 300px; background: #000000; padding: 10px; border-radius: 10px; position: relative;">
+    <span id="closeQr" style="position:absolute; top:5px; right:10px; cursor:pointer;">✖</span>
+    <div id="qr-reader" style="width:100%;"></div>
+  </div>
+</div>
+
+<script>
+  const qrModal = document.getElementById('qrModal');
+  const qrScanBtn = document.getElementById('qrScanBtn');
+  const closeQr = document.getElementById('closeQr');
+
+  qrScanBtn.addEventListener('click', () => {
+    qrModal.style.display = 'flex';
+    startScanner();
+  });
+
+  closeQr.addEventListener('click', () => {
+    qrModal.style.display = 'none';
+    html5QrcodeScanner.clear();
+  });
+
+  let html5QrcodeScanner;
+
+  function startScanner() {
+    html5QrcodeScanner = new Html5Qrcode("qr-reader");
+    html5QrcodeScanner.start(
+      { facingMode: "environment" },
+      {
+        fps: 10,
+        qrbox: 250
+      },
+      qrCodeMessage => {
+        alert("QR Code detected: " + qrCodeMessage);
+        html5QrcodeScanner.stop();
+        qrModal.style.display = 'none';
+      },
+      errorMessage => {
+        // optional: handle scan errors
+        console.log(errorMessage);
+      }
+    ).catch(err => {
+      console.error("Unable to start QR scanner", err);
+    });
+  }
+</script>
+
+
+<!-- Include Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+      </ul>
+
+    </nav>
+  </header>
+
+
+
+  <!--end top header-->
+
+
+   <!--start sidebar-->
+   <aside class="sidebar-wrapper" data-simplebar="true">
+    <div class="sidebar-header">
+      
+<div class="logo-icon">
+  <!-- Full logo -->
+  <a href="index.html"><img src="assets/images/logo (20).png" class="logo-img full-logo" alt=""></a>
+
+  <!-- Small logo (favicon) - hidden initially -->
+  <a href="index.html"><img src="assets/images/favi.png" class="logo-img small-logo d-none" alt="" style="width: 35px;">
+</a>
+  </div>
+
+<script>
+  document.querySelector('.btn-toggle a').addEventListener('click', function () {
+    // Check if the screen width is for laptop or larger (e.g., >=992px for Bootstrap's lg breakpoint)
+    if (window.innerWidth >= 992) {
+      document.querySelector('.full-logo').classList.toggle('d-none');
+      document.querySelector('.small-logo').classList.toggle('d-none');
+    }
+  });
+</script>
+
+
+
+      
+      <div class="sidebar-close">
+        <span class="material-icons-outlined">close</span>
+      </div>
+    </div>
+  <div class="sidebar-nav">
+    <!--navigation-->
+    <ul class="metismenu" id="sidenav">
+        <li class="ms-3">Menu</li>
+
+        <li>
+            <a href="index.html">
+                <div class="parent-icon"><i class="material-icons-outlined">home</i></div>
+                <div class="menu-title">Home</div>
+            </a>
+        </li>
+
+        <li>
+            <a href="activation.html">
+                <div class="parent-icon"><i class="material-icons-outlined">swap_horiz</i></div>
+                <div class="menu-title">Arbitrage</div>
+            </a>
+        </li>
+
+        <li>
+            <a href="downline.html">
+                <div class="parent-icon"><i class="material-icons-outlined">analytics</i></div>
+                <div class="menu-title">Analytics</div>
+            </a>
+        </li>
+
+        <li>
+            <a href="fundhis.html">
+                <div class="parent-icon"><i class="material-icons-outlined">history</i></div>
+                <div class="menu-title">History</div>
+            </a>
+        </li>
+
+        <li>
+            <a href="daily.html">
+                <div class="parent-icon"><i class="material-icons-outlined">attach_money</i></div>
+                <div class="menu-title">Profit</div>
+            </a>
+        </li>
+         <li>
+    <a href="contact.html">
+        <div class="parent-icon"><i class="material-icons-outlined">contact_mail</i></div>
+        <div class="menu-title">Contact</div>
+    </a>
+</li>
+
+
+    
+    </ul>
+    <!--end navigation-->
+</div>
+
+  </aside>
+<!--end sidebar-->
+
+  <!--start main wrapper-->
+  <main class="main-wrapper">
+    <div class="main-content">
+      <!--breadcrumb-->
+				<div class="page-breadcrumb d-none d-sm-flex align-items-center mb-3">
+				
+			
+				
+				</div>
+				<!--end breadcrumb-->
+<div class="container-fluid">
+    <div class="">
+
+<div class="container  mb-3">
+    <div class="qss-search-container d-flex align-items-center p-2">
+        <span class="qss-icon me-2" role="img" aria-label="Fire emoji">🔥</span>
+
+        <input type="text" class="qss-input form-control form-control-lg border-0 bg-transparent text-white shadow-none" placeholder="CFX" aria-label="Search input">
+
+        <button class="qss-search-button btn p-0 ms-2" type="submit" aria-label="Search">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-search text-white-50" viewBox="0 0 16 16">
+                <path d="M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001c.148.148.272.33.39.505l4.493 4.493a1 1 0 0 0 1.414-1.414l-4.493-4.493c-.175-.118-.357-.242-.505-.39zM12 6.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0z"/>
+            </svg>
+        </button>
+    </div>
+</div>
+
+
+
+<div class="container ">
+  <div class="row g-3 align-items-stretch">
+
+    <!-- Left Column: Total Withdrawal -->
+    <div class="col-lg-6 col-12">
+      <div class="jjjd p-3 rounded" style="background-color: #0d1014; color: #fff;">
+        <p class="mb-1">Total Withdrawal</p>
+        <div class="abc-header d-flex justify-content-between align-items-center flex-wrap">
+          <div>
+            <h2 class="abc-value mb-0">4.76</h2>
+            <p class="abc-subtext mb-1" style="color: #dc3545;">≈ ₹422.77</p>
+            <p class="text-success mb-0 pnl-animate" style="font-size: 9px;">
+              Today's PNL <span>+0.00902917 USDT (+0.19%)</span>
+            </p>
+          </div>
+          <a href="edit.html">
+            <button class="abc-btn-yellow btn btn-warning btn-sm mt-2 mt-lg-0">
+              Add Funds
+            </button>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right Column: Actions -->
+    <div class="col-lg-6 col-12">
+      <div class="jjjd p-2 " style="background-color: #0d1014; color: #fff;" >
+   
+      <div class="abc-actions d-flex mt-0 justify-content-between flex-wrap gap-2 p-3 rounded" >
+       
+        <div class="abc-action-item text-center">
+          <a href="edit.html" class="text-decoration-none text-white">
+            <div class="abc-icon bg-dark rounded-circle d-flex align-items-center justify-content-center mb-1" style="width:50px; height:50px;">
+              <i class="fa-solid fa-arrow-down"></i>
+            </div>
+            <p class="mb-0">Deposit</p>
+          </a>
+        </div>
+
+        <div class="abc-action-item text-center">
+          <a href="compose.html" class="text-decoration-none text-white">
+            <div class="abc-icon bg-dark rounded-circle d-flex align-items-center justify-content-center mb-1" style="width:50px; height:50px;">
+              <i class="fa-solid fa-sack-dollar"></i>
+            </div>
+            <p class="mb-0">Withdrawal</p>
+          </a>
+        </div>
+
+        <div class="abc-action-item text-center">
+          <a href="fundhis.html" class="text-decoration-none text-white">
+            <div class="abc-icon bg-dark rounded-circle d-flex align-items-center justify-content-center mb-1" style="width:50px; height:50px;">
+              <i class="fa-solid fa-right-left"></i>
+            </div>
+            <p class="mb-0">Direct Team</p>
+          </a>
+        </div>
+
+        <div class="abc-action-item text-center">
+          <a href="daily.html" class="text-decoration-none text-white">
+            <div class="abc-icon bg-dark rounded-circle d-flex align-items-center justify-content-center mb-1" style="width:50px; height:50px;">
+              <i class="fa-solid fa-border-all"></i>
+            </div>
+            <p class="mb-0">Profit</p>
+          </a>
+        </div>
+      </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+
+
+        <div class=" mb-2">
+            <div class="row">
+                <!-- First Card -->
+                <div class="col-lg-6">
+                    <div class="abc-card-yellow   d-flex justify-content-between align-items-center p-3">
+                        <div class="d-flex align-items-center">
+                            <div class="abc-icon-box me-2">
+                                <i class="fa-solid fa-gift"></i>
+                            </div>
+                            <div>
+                                <h6 class="mb-0 fw-bold">Referral Dhamaka 2025</h6>
+                                <p class="mb-0 small">Share $100K in USDT Token Vouchers</p>
+                            </div>
+                        </div>
+                        <button class="btn btn-dark btn-sm fw-bold px-3">Invite</button>
+                    </div>
+                </div>
+
+                <!-- Second Card -->
+                <div class="col-lg-6">
+                    <div class="abc-card-yellow mb-1   d-flex justify-content-between align-items-center p-3">
+                        <span>Discover personalized home experiences!</span>
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+   <div class="jjjd mb-2 mt-2" style="padding: 0px; border-radius: 0px;">
+    <!-- TradingView Widget BEGIN -->
+<!-- TradingView Widget BEGIN -->
+<div class="tradingview-wrapper">
+  <div class="tradingview-widget-container">
+    <div class="tradingview-widget-container__widget"></div>
+    <div class="tradingview-widget-copyright">
+      <a href="https://www.tradingview.com/markets/" rel="noopener nofollow" target="_blank">
+        <span class="blue-text">Ticker tape</span>
+      </a>
+      <span class="trademark"> by TradingView</span>
+    </div>
+    <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-ticker-tape.js" async>
+    {
+    "symbols": [
+      { "proName": "FOREXCOM:SPXUSD", "title": "S&P 500 Index" },
+      { "proName": "FOREXCOM:NSXUSD", "title": "US 100 Cash CFD" },
+      { "proName": "FX_IDC:EURUSD", "title": "EUR to USD" },
+      { "proName": "BITSTAMP:BTCUSD", "title": "Bitcoin" },
+      { "proName": "BITSTAMP:ETHUSD", "title": "Ethereum" }
+    ],
+    "colorTheme": "dark",
+    "isTransparent": true,
+    "locale": "en",
+    "displayMode": "regular"
+    }
+    </script>
+  </div>
+</div>
+
+<!-- TradingView Widget END -->
+<!-- TradingView Widget END -->
+   </div>
+
+
+        <div class="row g-2 align-items-stretch">
+            <!-- Total Net Profit -->
+            <div class="col-6 col-md-3">
+                <div class="abc-card-dark p-3 h-100">
+                    <div class="d-flex align-items-center mb-1">
+                        <i class="fa-solid fa-chart-line me-2 text-success"></i>
+                        <h6 class="small mb-2">Total Net Profit</h6>
+                    </div>
+                    <h4 class="fw-bold text-success mb-2">$94,023.25</h4>
+                    <h6 class="small mb-0 text-secondary">Gross: $106,610.27</h6>
+                </div>
+            </div>
+
+            <!-- Success Rate -->
+            <div class="col-6 col-md-3">
+                <div class="abc-card-dark p-3 h-100">
+                    <div class="d-flex align-items-center mb-1">
+                        <i class="fa-solid fa-check-circle me-2 text-primary"></i>
+                        <h6 class="small mb-2">Success Rate</h6>
+                    </div>
+                    <h4 class="fw-bold mb-2">100.00%</h4>
+                    <p class="small mb-0 text-secondary">12327 of 12327 trades</p>
+                </div>
+            </div>
+
+            <!-- Total Volume -->
+            <div class="col-6 col-md-3">
+                <div class="abc-card-dark p-3 h-100">
+                    <div class="d-flex align-items-center mb-1">
+                        <i class="fa-solid fa-coins me-2 text-warning"></i>
+                        <h6 class="small mb-2">Total Volume</h6>
+                    </div>
+                    <h5 class="fw-bold mb-2">$588,994</h5>
+                    <h6 class="small mb-0 text-secondary">Fees: $12,587.02</h6>
+                </div>
+            </div>
+
+            <!-- Avg Profit / Trade -->
+            <div class="col-6 col-md-3">
+                <div class="abc-card-dark p-3 h-100">
+                    <div class="d-flex align-items-center mb-1">
+                        <i class="fa-solid fa-dollar-sign me-2 text-info"></i>
+                        <h6 class="small mb-2">Avg Profit </h6>
+                    </div>
+                    <h5 class="fw-bold mb-2">$7.63</h5>
+                    <p class="small mb-0 text-secondary">Across 4 tickers, 12 pairs</p>
+                </div>
+            </div>
+        </div>
+        <div class="container ">
+    <div class="row">
+       <div class="col-12 col-lg-12 " style="    margin-bottom: -27px;">
+                    <div class=" " style="padding: 0px; ">
+                       <!-- TradingView Widget BEGIN -->
+<div class="tradingview-widget-container-wrapper">
+  <div class="tradingview-widget-container mb-0" style="width: 100%; height: 100%;">
+    <iframe scrolling="no" allowtransparency="true" frameborder="0" src="https://www.tradingview-widget.com/embed-widget/advanced-chart/?locale=en#%7B%22autosize%22%3Atrue%2C%22symbol%22%3A%22NASDAQ%3AAAPL%22%2C%22interval%22%3A%22D%22%2C%22timezone%22%3A%22Etc%2FUTC%22%2C%22theme%22%3A%22dark%22%2C%22style%22%3A%221%22%2C%22hide_top_toolbar%22%3Afalse%2C%22hide_side_toolbar%22%3Atrue%2C%22hide_legend%22%3Afalse%2C%22allow_symbol_change%22%3Atrue%2C%22details%22%3Afalse%2C%22backgroundColor%22%3A%22rgba(0%2C%200%2C%200%2C%201)%22%2C%22gridColor%22%3A%22rgba(242%2C%20242%2C%20242%2C%200.06)%22%2C%22width%22%3A%22100%25%22%2C%22height%22%3A%22100%25%22%2C%22utm_source%22%3A%22design.mlmsoftware.services%22%2C%22utm_medium%22%3A%22widget_new%22%2C%22utm_campaign%22%3A%22advanced-chart%22%2C%22page-uri%22%3A%22design.mlmsoftware.services%2FPrajwal%2FTradingETF%2Findex2.html%22%7D" title="advanced chart TradingView widget" lang="en" style="user-select: none; box-sizing: border-box; display: block; height: calc(100% - 32px); width: 100%;"></iframe>
+    <div class="tradingview-widget-copyright">
+      <a href="https://www.tradingview.com/symbols/NASDAQ-AAPL/?utm_source=design.mlmsoftware.services&amp;utm_medium=widget_new&amp;utm_campaign=advanced-chart" rel="noopener nofollow" target="_blank">
+        <span class="blue-text">AAPL stock chart</span>
+      </a>
+      <span class="trademark"> by TradingView</span>
+    </div>
+    
+  <style>
+	.tradingview-widget-copyright {
+		font-size: 13px !important;
+		line-height: 32px !important;
+		text-align: center !important;
+		vertical-align: middle !important;
+		/* @mixin sf-pro-display-font; */
+		font-family: -apple-system, BlinkMacSystemFont, 'Trebuchet MS', Roboto, Ubuntu, sans-serif !important;
+		color: #B2B5BE !important;
+	}
+
+	.tradingview-widget-copyright .blue-text {
+		color: #2962FF !important;
+	}
+
+	.tradingview-widget-copyright a {
+		text-decoration: none !important;
+		color: #B2B5BE !important;
+	}
+
+	.tradingview-widget-copyright a:visited {
+		color: #B2B5BE !important;
+	}
+
+	.tradingview-widget-copyright a:hover .blue-text {
+		color: #1E53E5 !important;
+	}
+
+	.tradingview-widget-copyright a:active .blue-text {
+		color: #1848CC !important;
+	}
+
+	.tradingview-widget-copyright a:visited .blue-text {
+		color: #2962FF !important;
+	}
+	</style></div>
+</div>
+<!-- TradingView Widget END -->
+
+<style>
+.tradingview-widget-container-wrapper {
+  width: 100%;
+  height: 70vh; /* Adjust height as needed */
+  min-height: 300px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Make it scale well on mobile */
+@media (max-width: 768px) {
+  .tradingview-widget-container-wrapper {
+    height: 60vh;
+  }
+}
+@media (max-width: 480px) {
+  .tradingview-widget-container-wrapper {
+    
+  }
+}
+</style>
+
+                    </div>
+                </div>
+    </div>
+</div>
+        <div class="container ">
+            <div class="row ">
+                <!-- Left Column -->
+                <div class="col-12 col-lg-4  ">
+                    <div class="jjjd">
+                        <div class="abc-header">
+                            <div>
+                                <h5 class="mb-0">Current Balance</h5>
+                                <p class="small mb-0 text-secondary" style="font-size: 12px;">Your current account
+                                    balance</p>
+                                <h2 class="abc-value" style="color: #fbbd18;">4.76</h2>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column -->
+                <div class="col-12 col-lg-8 ">
+                    <div class="jjjd">
+
+                        <h5 class="mb-0">Quick Actions</h5>
+                        <div class="row g-3 mt-1">
+                            <div class="col-12 col-lg-4">
+                                <a href="activation.html">  <button type="submit" class="yyde1 w-100">View All Arbitrages </button>
+                           </a> </div>
+                            <div class="col-12 col-lg-4">
+                          <a href="downline.html">        <button type="submit" class="yyde2 w-100">Advance Analytics</button>
+                            </a></div>
+                            <div class="col-12 col-lg-4">
+                              <a href="daily.html">    <button type="submit" class="yyde3 w-100">Profit Summary</button>
+                           </a> </div>
+                        </div>
+
+
+
+
+                    </div>
+                </div>
+          
+    </div>
+</div>
+
+
+
+
+
+
+<div class="container ">
+  <div class="row">
+        <div class="col-lg-6 col-12 ">
+            <div class="card def-history-card mb-0" >
+                <div class="card-body def-history-card-body">
+                    <h2 class="card-title def-balance-history-title">Balance History</h2>
+                    <p class="card-subtitle mb-3 text-muted def-balance-history-subtitle">
+                        Recent deposits, withdrawals, and balance changes
+                    </p>
+
+                    <div class="table-responsive def-table-wrapper">
+                        <table class="table table-borderless def-balance-history-table">
+                            <thead>
+                                <tr>
+                                    <th scope="col" class="def-table-header-date">Date</th>
+                                    <th scope="col" class="def-table-header-type">Type</th>
+                                    <th scope="col" class="text-right def-table-header-amount">Amount</th>
+                                    <th scope="col" class="text-right def-table-header-balance">Balance after</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <!-- Latest 4 rows visible by default -->
+                                <tr class="def-table-row"> <td>7/27/2025, 8:13:04 PM</td> <td><span class="badge badge-success def-type-badge def-type-deposit">Deposit</span></td> <td class="text-right" style="color:#4CAF50;">+ $1,294.00</td> <td class="text-right">$26,093.00</td> </tr>
+                                <tr class="def-table-row"> <td>7/25/2025, 2:59:30 PM</td> <td><span class="badge badge-danger def-type-badge def-type-withdrawal">Withdrawal</span></td> <td class="text-right" style="color:#dc3545;">- $1,700.00</td> <td class="text-right">$24,799.00</td> </tr>
+                                <tr class="def-table-row"> <td>7/22/2025, 4:21:35 AM</td> <td><span class="badge badge-success def-type-badge def-type-deposit">Deposit</span></td> <td class="text-right" style="color:#4CAF50;">+ $1,465.00</td> <td class="text-right">$23,099.00</td> </tr>
+                                <tr class="def-table-row"> <td>7/19/2025, 1:58:25 PM</td> <td><span class="badge badge-danger def-type-badge def-type-withdrawal">Withdrawal</span></td> <td class="text-right" style="color:#dc3545;">- $1,158.00</td> <td class="text-right">$21,634.00</td> </tr>
+     <tr class="def-table-row"> <td>7/27/2025, 8:13:04 PM</td> <td><span class="badge badge-success def-type-badge def-type-deposit">Deposit</span></td> <td class="text-right" style="color:#4CAF50;">+ $1,294.00</td> <td class="text-right">$26,093.00</td> </tr>
+                                <tr class="def-table-row"> <td>7/25/2025, 2:59:30 PM</td> <td><span class="badge badge-danger def-type-badge def-type-withdrawal">Withdrawal</span></td> <td class="text-right" style="color:#dc3545;">- $1,700.00</td> <td class="text-right">$24,799.00</td> </tr>
+                             
+                                <!-- Hidden rows -->
+                                <tr class="def-table-row more-rows" style="display: none;"> <td>7/18/2025, 11:45:00 AM</td> <td><span class="badge badge-success def-type-badge def-type-deposit">Deposit</span></td> <td class="text-right" style="color:#4CAF50;">+ $3,639.00</td> <td class="text-right">$20,476.00</td> </tr>
+                                <tr class="def-table-row more-rows" style="display: none;"> <td>7/11/2025, 9:24:43 PM</td> <td><span class="badge badge-success def-type-badge def-type-deposit">Deposit</span></td> <td class="text-right" style="color:#4CAF50;">+ $2,155.00</td> <td class="text-right">$16,837.00</td> </tr>
+                                <tr class="def-table-row more-rows" style="display: none;"> <td>7/10/2025, 5:43:06 AM</td> <td><span class="badge badge-danger def-type-badge def-type-withdrawal">Withdrawal</span></td> <td class="text-right" style="color:#dc3545;">- $1,785.00</td> <td class="text-right">$14,682.00</td> </tr>
+                                <tr class="def-table-row more-rows" style="display: none;"> <td>7/7/2025, 2:19:34 AM</td> <td><span class="badge badge-success def-type-badge def-type-deposit">Deposit</span></td> <td class="text-right" style="color:#4CAF50;">+ $4,897.00</td> <td class="text-right">$12,897.00</td> </tr>
+                                <tr class="def-table-row more-rows" style="display: none;"> <td>7/6/2025, 1:51:24 AM</td> <td><span class="badge badge-danger def-type-badge def-type-withdrawal">Withdrawal</span></td> <td class="text-right" style="color:#dc3545;">- $2,000.00</td> <td class="text-right">$8,000.00</td> </tr>
+                                <tr class="def-table-row more-rows" style="display: none;"> <td>7/5/2025, 1:09:30 AM</td> <td><span class="badge badge-success def-type-badge def-type-deposit">Deposit</span></td> <td class="text-right" style="color:#4CAF50;">+ $1,000.00</td> <td class="text-right">$6,000.00</td> </tr>
+                                <tr class="def-table-row more-rows" style="display: none;"> <td>7/4/2025, 1:21:27 AM</td> <td><span class="badge badge-danger def-type-badge def-type-withdrawal">Withdrawal</span></td> <td class="text-right" style="color:#dc3545;">- $5,000.00</td> <td class="text-right">$5,000.00</td> </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <!-- More Button -->
+                    <div class="text-center mt-3">
+                        <button id="showMoreBtn" class="btn yyde2">More</button>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+        
+<script>
+    const showMoreBtn = document.getElementById('showMoreBtn');
+    showMoreBtn.addEventListener('click', () => {
+        const hiddenRows = document.querySelectorAll('.more-rows');
+        hiddenRows.forEach(row => row.style.display = 'table-row');
+        showMoreBtn.style.display = 'none'; // hide the button after click
+    });
+</script>
+    <div class="col-lg-6 col-12">
+      <div class="dxss-card card text-white bg-dark border-0 p-4 mb-0">
+        <h3 class="dxss-header card-title mb-4">Profit by Exchange</h3>
+
+        <!-- Tabs -->
+        <ul class="nav nav-tabs dxss-nav-tabs mb-4" id="profitTabs" role="tablist">
+          <li class="nav-item" role="presentation">
+            <button class="nav-link active dxss-tab-active" id="gross-tab" data-bs-toggle="tab" data-bs-target="#gross" type="button" role="tab">Gross Profit</button>
+          </li>
+          <li class="nav-item" role="presentation">
+            <button class="nav-link dxss-tab" id="net-tab" data-bs-toggle="tab" data-bs-target="#net" type="button" role="tab">Net Profit</button>
+          </li>
+          <li class="nav-item" role="presentation">
+            <button class="nav-link dxss-tab" id="volume-tab" data-bs-toggle="tab" data-bs-target="#volume" type="button" role="tab">Volume</button>
+          </li>
+          <li class="nav-item" role="presentation">
+            <button class="nav-link dxss-tab" id="trade-tab" data-bs-toggle="tab" data-bs-target="#trade" type="button" role="tab">Trade Count</button>
+          </li>
+        </ul>
+
+        <!-- Chart container -->
+        <div class="dxss-chart-container d-flex flex-column align-items-center">
+          <!-- Your chart goes here -->
+        </div>
+
+        <!-- Tab content -->
+        <div class="tab-content mt-3">
+          <!-- First tab: sentence -->
+          <div class="tab-pane fade show active text-center" id="gross" role="tabpanel">
+            <img src="assets/images/pie.png" alt="Net Profit Image" class="img-fluid">
+          </div>
+
+          <!-- Second tab: image -->
+          <div class="tab-pane fade text-center" id="net" role="tabpanel">
+            <img src="assets/images/pie.png" alt="Net Profit Image" class="img-fluid">
+          </div>
+
+          <!-- Third tab: single word -->
+          <div class="tab-pane fade text-center" id="volume" role="tabpanel">
+            <img src="assets/images/pie.png" alt="Net Profit Image" class="img-fluid">
+          </div>
+
+          <!-- Fourth tab: another sentence -->
+          <div class="tab-pane fade text-center" id="trade" role="tabpanel">
+            <img src="assets/images/pie.png" alt="Net Profit Image" class="img-fluid">
+          </div>
+        </div>
+
+      </div>
+    </div>
+ 
+
+  </div>
+</div>
+
+
+<!-- Make sure Bootstrap JS is included -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<div class="container mb-3">
+    <div class="row">
+          <div class="col-lg-6 col-12">
+            <div class="">
+      <div class="dxss-card card text-white bg-dark border-0 p-4 mb-0">
+        <h3 class="dxss-header card-title mb-4">Top Performing Pairs</h3>
+
+        <!-- Tabs -->
+        <ul class="nav nav-tabs dxss-nav-tabs mb-4" id="profitTabs" role="tablist">
+          <li class="nav-item" role="presentation">
+            <button class="nav-link active dxss-tab-active" id="gross-tab" data-bs-toggle="tab" data-bs-target="#gross" type="button" role="tab" aria-selected="true">By Profit</button>
+          </li>
+          <li class="nav-item" role="presentation">
+            <button class="nav-link dxss-tab" id="net-tab" data-bs-toggle="tab" data-bs-target="#net" type="button" role="tab" aria-selected="false" tabindex="-1">By Volume </button>
+          </li>
+          
+          <li class="nav-item" role="presentation">
+            <button class="nav-link dxss-tab" id="trade-tab" data-bs-toggle="tab" data-bs-target="#trade" type="button" role="tab" aria-selected="false" tabindex="-1">By Trade Count</button>
+          </li>
+        </ul>
+
+        <!-- Chart container -->
+        <div class="dxss-chart-container d-flex flex-column align-items-center">
+          <!-- Your chart goes here -->
+        </div>
+
+        <!-- Tab content -->
+        <div class="tab-content mt-3">
+          <!-- First tab: sentence -->
+          <div class="tab-pane fade show active text-center" id="gross" role="tabpanel" aria-labelledby="gross-tab">
+            <img src="assets/images/bar.png" alt="Net Profit Image" class="img-fluid">
+          </div>
+
+          <!-- Second tab: image -->
+          <div class="tab-pane fade text-center" id="net" role="tabpanel" aria-labelledby="net-tab">
+            <img src="assets/images/bar.png" alt="Net Profit Image" class="img-fluid">
+          </div>
+
+          <!-- Third tab: single word -->
+        
+
+          <!-- Fourth tab: another sentence -->
+          <div class="tab-pane fade text-center" id="trade" role="tabpanel" aria-labelledby="trade-tab">
+            <img src="assets/images/bar.png" alt="Net Profit Image" class="img-fluid">
+          </div>
+        </div>
+
+      </div>
+    </div>
+          </div>
+        <div class="col-lg-6 col-12">
+            <div class="rrrr-card">
+                
+                <div class="rrrr-header">
+                    <span class="rrrr-title">Recent Arbitrages</span>
+                    <a href="activation.html" class="rrrr-link">View all arbitrages </a>
+                </div>
+
+                <div class="rrrr-table-container">
+                    <table class="rrrr-table">
+                        <thead>
+                            <tr>
+                                <th>Time Ago</th>
+                                <th>Bought From</th>
+                                <th>Sold To</th>
+                                <th>Ticker</th>
+                                <th class="rrrr-text-right">Profit</th>
+                                <th class="rrrr-text-right">Profit %</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>8 minutes ago</td>
+                                <td>BYBIT</td>
+                                <td>BINANCE</td>
+                                <td>BNBUSDT</td>
+                                <td class="rrrr-profit">$6.56</td>
+                                <td class="rrrr-profit-percent">0.03%</td>
+                            </tr>
+                            <tr>
+                                <td>18 minutes ago</td>
+                                <td>OKX</td>
+                                <td>BITGET</td>
+                                <td>XRPUSDT</td>
+                                <td class="rrrr-profit">$5.27</td>
+                                <td class="rrrr-profit-percent">0.02%</td>
+                            </tr>
+                            <tr>
+                                <td>35 minutes ago</td>
+                                <td>BITGET</td>
+                                <td>BINANCE</td>
+                                <td>BNBUSDT</td>
+                                <td class="rrrr-profit">$12.33</td>
+                                <td class="rrrr-profit-percent">0.05%</td>
+                            </tr>
+                            <tr>
+                                <td>45 minutes ago</td>
+                                <td>BITGET</td>
+                                <td>BYBIT</td>
+                                <td>BNBUSDT</td>
+                                <td class="rrrr-profit">$8.22</td>
+                                <td class="rrrr-profit-percent">0.03%</td>
+                            </tr>
+                            <tr>
+                                <td>55 minutes ago</td>
+                                <td>BYBIT</td>
+                                <td>BITGET</td>
+                                <td>XRPUSDT</td>
+                                <td class="rrrr-profit">$3.52</td>
+                                <td class="rrrr-profit-percent">0.01%</td>
+                            </tr>
+                            <tr>
+                                <td>1 hour ago</td>
+                                <td>BITGET</td>
+                                <td>OKX</td>
+                                <td>BNBUSDT</td>
+                                <td class="rrrr-profit">$6.23</td>
+                                <td class="rrrr-profit-percent">0.02%</td>
+                            </tr>
+                            <tr>
+                                <td>1 hour ago</td>
+                                <td>BINANCE</td>
+                                <td>BYBIT</td>
+                                <td>BNBUSDT</td>
+                                <td class="rrrr-profit">$4.60</td>
+                                <td class="rrrr-profit-percent">0.02%</td>
+                            </tr>
+                            <tr>
+                                <td>1 hour ago</td>
+                                <td>BITGET</td>
+                                <td>BYBIT</td>
+                                <td>BNBUSDT</td>
+                                <td class="rrrr-profit">$8.42</td>
+                                <td class="rrrr-profit-percent">0.03%</td>
+                            </tr>
+                            <tr>
+                                <td>1 hour ago</td>
+                                <td>BITGET</td>
+                                <td>OKX</td>
+                                <td>BNBUSDT</td>
+                                <td class="rrrr-profit">$6.27</td>
+                                <td class="rrrr-profit-percent">0.02%</td>
+                            </tr>
+                            <tr>
+                                <td>1 hour ago</td>
+                                <td>BYBIT</td>
+                                <td>BITGET</td>
+                                <td>XRPUSDT</td>
+                                <td class="rrrr-profit">$1.76</td>
+                                <td class="rrrr-profit-percent">0.01%</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</div>
+
+
+    <div class="container mb-5">
+        <div class="rrrr-card">
+<div class="gfff-container">
+    <div class="gfff-header">Profit Trends</div>
+
+    <!-- Tabs (Radio Buttons) -->
+    <input type="radio" name="gfff-tab" id="tab-last-hour" checked>
+    <label class="gfff-tab-button" for="tab-last-hour">Last Hour</label>
+
+    <input type="radio" name="gfff-tab" id="tab-last-6-hours">
+    <label class="gfff-tab-button" for="tab-last-6-hours">Last 6 Hours</label>
+
+    <input type="radio" name="gfff-tab" id="tab-last-24-hours">
+    <label class="gfff-tab-button" for="tab-last-24-hours">Last 24 Hours</label>
+
+    <input type="radio" name="gfff-tab" id="tab-last-3-days">
+    <label class="gfff-tab-button" for="tab-last-3-days">Last 3 Days</label>
+
+    <input type="radio" name="gfff-tab" id="tab-last-7-days">
+    <label class="gfff-tab-button" for="tab-last-7-days">Last 7 Days</label>
+
+    <div class="gfff-layout">
+        <!-- Sidebar -->
+        <div class="gfff-sidebar">
+            <!-- Last Hour -->
+            <div class="gfff-card gfff-tab-last-hour">
+                <div class="gfff-card-title">Arbitrage Count</div>
+                <div class="gfff-card-value">5</div>
+            </div>
+            <div class="gfff-card gfff-tab-last-hour">
+                <div class="gfff-card-title">Gross Profit</div>
+                <div class="gfff-card-value">$26.80</div>
+            </div>
+            <div class="gfff-card gfff-tab-last-hour">
+                <div class="gfff-card-title">Net Profit</div>
+                <div class="gfff-card-value gfff-value-green">$23.01</div>
+            </div>
+            <div class="gfff-card gfff-tab-last-hour">
+                <div class="gfff-card-title">Total Volume</div>
+                <div class="gfff-card-value gfff-value-orange">$260,956.80</div>
+            </div>
+
+            <!-- Last 6 Hours -->
+            <div class="gfff-card gfff-tab-last-6">
+                <div class="gfff-card-title">Arbitrage Count</div>
+                <div class="gfff-card-value">8</div>
+            </div>
+            <div class="gfff-card gfff-tab-last-6">
+                <div class="gfff-card-title">Gross Profit</div>
+                <div class="gfff-card-value">$50.10</div>
+            </div>
+            <div class="gfff-card gfff-tab-last-6">
+                <div class="gfff-card-title">Net Profit</div>
+                <div class="gfff-card-value gfff-value-green">$42.00</div>
+            </div>
+            <div class="gfff-card gfff-tab-last-6">
+                <div class="gfff-card-title">Total Volume</div>
+                <div class="gfff-card-value gfff-value-orange">$512,000.00</div>
+            </div>
+            <div class="gfff-card gfff-tab-last-24">
+                <div class="gfff-card-title">Arbitrage Count</div>
+                <div class="gfff-card-value">38</div>
+            </div>
+            <div class="gfff-card gfff-tab-last-24">
+                <div class="gfff-card-title">Gross Profit</div>
+                <div class="gfff-card-value">$50.10</div>
+            </div>
+            <div class="gfff-card gfff-tab-last-24">
+                <div class="gfff-card-title">Net Profit</div>
+                <div class="gfff-card-value gfff-value-green">$42.00</div>
+            </div>
+            <div class="gfff-card gfff-tab-last-24">
+                <div class="gfff-card-title">Total Volume</div>
+                <div class="gfff-card-value gfff-value-orange">$512,000.00</div>
+            </div>
+             <div class="gfff-card gfff-tab-last-3">
+                <div class="gfff-card-title">Arbitrage Count</div>
+                <div class="gfff-card-value">28</div>
+            </div>
+            <div class="gfff-card gfff-tab-last-3">
+                <div class="gfff-card-title">Gross Profit</div>
+                <div class="gfff-card-value">$470.10</div>
+            </div>
+            <div class="gfff-card gfff-tab-last-3">
+                <div class="gfff-card-title">Net Profit</div>
+                <div class="gfff-card-value gfff-value-green">$1142.00</div>
+            </div>
+            <div class="gfff-card gfff-tab-last-3">
+                <div class="gfff-card-title">Total Volume</div>
+                <div class="gfff-card-value gfff-value-orange">$12,000.00</div>
+            </div>
+  <div class="gfff-card gfff-tab-last-7">
+                <div class="gfff-card-title">Arbitrage Count</div>
+                <div class="gfff-card-value">18</div>
+            </div>
+            <div class="gfff-card gfff-tab-last-7">
+                <div class="gfff-card-title">Gross Profit</div>
+                <div class="gfff-card-value">150.10</div>
+            </div>
+            <div class="gfff-card gfff-tab-last-7">
+                <div class="gfff-card-title">Net Profit</div>
+                <div class="gfff-card-value gfff-value-green">142.00</div>
+            </div>
+            <div class="gfff-card gfff-tab-last-7">
+                <div class="gfff-card-title">Total Volume</div>
+                <div class="gfff-card-value gfff-value-orange">$1512,000.00</div>
+            </div>
+            <!-- Add similar cards for Last 24 Hours, Last 3 Days, Last 7 Days -->
+        </div>
+
+        <!-- Main Content -->
+        <div class="gfff-main-content ">
+            <ul class="nav nav-tabs dxss-nav-tabs  mt-3 ml-3 ms-3 me-3" id="profitTabs" role="tablist">
+          <li class="nav-item mt-2" role="presentation">
+            <button class="nav-link active dxss-tab-active" id="gross-tab" data-bs-toggle="tab" data-bs-target="#gross" type="button" role="tab" aria-selected="true">Gross Profit</button>
+          </li>
+          <li class="nav-item mt-2" role="presentation">
+            <button class="nav-link dxss-tab" id="net-tab" data-bs-toggle="tab" data-bs-target="#net" type="button" role="tab" aria-selected="false" tabindex="-1">Net Profit</button>
+          </li>
+          <li class="nav-item mt-2" role="presentation">
+            <button class="nav-link dxss-tab" id="volume-tab" data-bs-toggle="tab" data-bs-target="#volume" type="button" role="tab" aria-selected="false" tabindex="-1">Volume</button>
+          </li>
+          <li class="nav-item mt-2" role="presentation">
+            <button class="nav-link dxss-tab" id="trade-tab" data-bs-toggle="tab" data-bs-target="#trade" type="button" role="tab" aria-selected="false" tabindex="-1">Trade Count</button>
+          </li>
+        </ul>
+            
+            <div class="gfff-tab-content gfff-tab-last-hour">
+                
+                <img src="assets/images/piee.png" alt="Last Hour Chart">
+            </div>
+            <div class="gfff-tab-content gfff-tab-last-6">
+                <img src="assets/images/piee.png" alt="Last 6 Hours Chart">
+            </div>
+            <div class="gfff-tab-content gfff-tab-last-24">
+                <img src="assets/images/piee.png" alt="Last 24 Hours Chart">
+            </div>
+            <div class="gfff-tab-content gfff-tab-last-3">
+                <img src="assets/images/piee.png" alt="Last 3 Days Chart">
+            </div>
+            <div class="gfff-tab-content gfff-tab-last-7">
+                <img src="assets/images/piee.png" alt="Last 7 Days Chart">
+            </div>
+        </div>
+    </div>
+</div>
+
+</div>
+
+</div></div>
+
+</div>
+
+
+
+
+
+
+</div>
+</main>
+<!--end main wrapper-->
+<!--start overlay-->
+<div class="overlay btn-toggle"></div>
+<!--end overlay-->
+<!--start footer-->
+<footer class="page-footer">
+  <div class="mobile-footer d-lg-none">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+    <a href="index.html">
+      <i class="bi bi-house-door-fill"></i>
+      Home
+    </a>
+
+    <a href="activation.html">
+      <i class="bi bi-arrow-repeat"></i>
+      Arbitrage
+    </a>
+
+    <a href="downline.html">
+      <i class="bi bi-bar-chart-fill"></i>
+      Analytics
+    </a>
+
+    <a href="fundhis.html">
+      <i class="bi bi-clock-history"></i>
+      History
+    </a>
+
+    <a href="daily.html">
+      <i class="bi bi-cash-stack"></i>
+      Profit
+    </a>
+  </div>
+</footer>
+
+  
+  <!--end footer-->
+
+  <!--start cart-->
+  <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasCart">
+    <div class="offcanvas-header border-bottom h-70">
+      <h5 class="mb-0" id="offcanvasRightLabel">8 New Orders</h5>
+      <a href="javascript:;" class="primaery-menu-close" data-bs-dismiss="offcanvas">
+        <i class="material-icons-outlined">close</i>
+      </a>
+    </div>
+    <div class="offcanvas-body p-0">
+      <div class="order-list">
+        <div class="order-item d-flex align-items-center gap-3 p-3 border-bottom">
+          <div class="order-img">
+            <img src="assets/images/orders/01.png" class="img-fluid rounded-3" width="75" alt="">
+          </div>
+          <div class="order-info flex-grow-1">
+            <h5 class="mb-1 order-title">White Men Shoes</h5>
+            <p class="mb-0 order-price">$289</p>
+          </div>
+          <div class="d-flex">
+            <a class="order-delete"><span class="material-icons-outlined">delete</span></a>
+            <a class="order-delete"><span class="material-icons-outlined">visibility</span></a>
+          </div>
+        </div>
+
+        <div class="order-item d-flex align-items-center gap-3 p-3 border-bottom">
+          <div class="order-img">
+            <img src="assets/images/orders/02.png" class="img-fluid rounded-3" width="75" alt="">
+          </div>
+          <div class="order-info flex-grow-1">
+            <h5 class="mb-1 order-title">Red Airpods</h5>
+            <p class="mb-0 order-price">$149</p>
+          </div>
+          <div class="d-flex">
+            <a class="order-delete"><span class="material-icons-outlined">delete</span></a>
+            <a class="order-delete"><span class="material-icons-outlined">visibility</span></a>
+          </div>
+        </div>
+
+        <div class="order-item d-flex align-items-center gap-3 p-3 border-bottom">
+          <div class="order-img">
+            <img src="assets/images/orders/03.png" class="img-fluid rounded-3" width="75" alt="">
+          </div>
+          <div class="order-info flex-grow-1">
+            <h5 class="mb-1 order-title">Men Polo Tshirt</h5>
+            <p class="mb-0 order-price">$139</p>
+          </div>
+          <div class="d-flex">
+            <a class="order-delete"><span class="material-icons-outlined">delete</span></a>
+            <a class="order-delete"><span class="material-icons-outlined">visibility</span></a>
+          </div>
+        </div>
+
+        <div class="order-item d-flex align-items-center gap-3 p-3 border-bottom">
+          <div class="order-img">
+            <img src="assets/images/orders/04.png" class="img-fluid rounded-3" width="75" alt="">
+          </div>
+          <div class="order-info flex-grow-1">
+            <h5 class="mb-1 order-title">Blue Jeans Casual</h5>
+            <p class="mb-0 order-price">$485</p>
+          </div>
+          <div class="d-flex">
+            <a class="order-delete"><span class="material-icons-outlined">delete</span></a>
+            <a class="order-delete"><span class="material-icons-outlined">visibility</span></a>
+          </div>
+        </div>
+
+        <div class="order-item d-flex align-items-center gap-3 p-3 border-bottom">
+          <div class="order-img">
+            <img src="assets/images/orders/05.png" class="img-fluid rounded-3" width="75" alt="">
+          </div>
+          <div class="order-info flex-grow-1">
+            <h5 class="mb-1 order-title">Fancy Shirts</h5>
+            <p class="mb-0 order-price">$758</p>
+          </div>
+          <div class="d-flex">
+            <a class="order-delete"><span class="material-icons-outlined">delete</span></a>
+            <a class="order-delete"><span class="material-icons-outlined">visibility</span></a>
+          </div>
+        </div>
+
+        <div class="order-item d-flex align-items-center gap-3 p-3 border-bottom">
+          <div class="order-img">
+            <img src="assets/images/orders/06.png" class="img-fluid rounded-3" width="75" alt="">
+          </div>
+          <div class="order-info flex-grow-1">
+            <h5 class="mb-1 order-title">Home Sofa Set </h5>
+            <p class="mb-0 order-price">$546</p>
+          </div>
+          <div class="d-flex">
+            <a class="order-delete"><span class="material-icons-outlined">delete</span></a>
+            <a class="order-delete"><span class="material-icons-outlined">visibility</span></a>
+          </div>
+        </div>
+
+        <div class="order-item d-flex align-items-center gap-3 p-3 border-bottom">
+          <div class="order-img">
+            <img src="assets/images/orders/07.png" class="img-fluid rounded-3" width="75" alt="">
+          </div>
+          <div class="order-info flex-grow-1">
+            <h5 class="mb-1 order-title">Black iPhone</h5>
+            <p class="mb-0 order-price">$1049</p>
+          </div>
+          <div class="d-flex">
+            <a class="order-delete"><span class="material-icons-outlined">delete</span></a>
+            <a class="order-delete"><span class="material-icons-outlined">visibility</span></a>
+          </div>
+        </div>
+
+        <div class="order-item d-flex align-items-center gap-3 p-3 border-bottom">
+          <div class="order-img">
+            <img src="assets/images/orders/08.png" class="img-fluid rounded-3" width="75" alt="">
+          </div>
+          <div class="order-info flex-grow-1">
+            <h5 class="mb-1 order-title">Goldan Watch</h5>
+            <p class="mb-0 order-price">$689</p>
+          </div>
+          <div class="d-flex">
+            <a class="order-delete"><span class="material-icons-outlined">delete</span></a>
+            <a class="order-delete"><span class="material-icons-outlined">visibility</span></a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="offcanvas-footer h-70 p-3 border-top">
+      <div class="d-grid">
+        <button type="button" class="btn btn-grd btn-grd-primary" data-bs-dismiss="offcanvas">View Products</button>
+      </div>
+    </div>
+  </div>
+  <!--end cart-->
+
+
+
+  <!--start switcher-->
+
+  
+  <div class="offcanvas offcanvas-end" data-bs-scroll="true" tabindex="-1" id="staticBackdrop">
+    <div class="offcanvas-header border-bottom h-70">
+      <div class="">
+        <h5 class="mb-0">Theme Customizer</h5>
+        <p class="mb-0">Customize your theme</p>
+      </div>
+      <a href="javascript:;" class="primaery-menu-close" data-bs-dismiss="offcanvas">
+        <i class="material-icons-outlined">close</i>
+      </a>
+    </div>
+    <div class="offcanvas-body">
+      <div>
+        <p>Theme variation</p>
+
+        <div class="row g-3">
+          <div class="col-12 col-xl-6">
+            <input type="radio" class="btn-check" name="theme-options" id="BlueTheme" checked>
+            <label class="btn btn-outline-secondary d-flex flex-column gap-1 align-items-center justify-content-center p-4" for="BlueTheme">
+              <span class="material-icons-outlined">contactless</span>
+              <span>Blue</span>
+            </label>
+          </div>
+          <div class="col-12 col-xl-6">
+            <input type="radio" class="btn-check" name="theme-options" id="LightTheme">
+            <label class="btn btn-outline-secondary d-flex flex-column gap-1 align-items-center justify-content-center p-4" for="LightTheme">
+              <span class="material-icons-outlined">light_mode</span>
+              <span>Light</span>
+            </label>
+          </div>
+          <div class="col-12 col-xl-6">
+            <input type="radio" class="btn-check" name="theme-options" id="DarkTheme">
+            <label class="btn btn-outline-secondary d-flex flex-column gap-1 align-items-center justify-content-center p-4" for="DarkTheme">
+              <span class="material-icons-outlined">dark_mode</span>
+              <span>Dark</span>
+            </label>
+          </div>
+          <div class="col-12 col-xl-6">
+            <input type="radio" class="btn-check" name="theme-options" id="SemiDarkTheme">
+            <label class="btn btn-outline-secondary d-flex flex-column gap-1 align-items-center justify-content-center p-4" for="SemiDarkTheme">
+              <span class="material-icons-outlined">contrast</span>
+              <span>Semi Dark</span>
+            </label>
+          </div>
+          <div class="col-12 col-xl-6">
+            <input type="radio" class="btn-check" name="theme-options" id="BoderedTheme">
+            <label class="btn btn-outline-secondary d-flex flex-column gap-1 align-items-center justify-content-center p-4" for="BoderedTheme">
+              <span class="material-icons-outlined">border_style</span>
+              <span>Bordered</span>
+            </label>
+          </div>
+        </div><!--end row-->
+
+      </div>
+    </div>
+  </div>
+  <!--start switcher-->
+
+  <!--bootstrap js-->
+  <script src="assets/js/bootstrap.bundle.min.js"></script>
+
+  <!--plugins-->
+  <script src="assets/js/jquery.min.js"></script>
+  <!--plugins-->
+  <script src="assets/plugins/perfect-scrollbar/js/perfect-scrollbar.js"></script>
+  <script src="assets/plugins/metismenu/metisMenu.min.js"></script>
+  <script src="assets/plugins/apexchart/apexcharts.min.js"></script>
+  <script src="assets/plugins/simplebar/js/simplebar.min.js"></script>
+  <script src="assets/plugins/peity/jquery.peity.min.js"></script>
+  <script>
+    $(".data-attributes span").peity("donut")
+  </script>
+  
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/dashboard1.js"></script>
+  <script>
+	   new PerfectScrollbar(".user-list")
+  </script>
+<script>
+  function copyToClipboard(id) {
+    const text = document.getElementById(id).innerText;
+    navigator.clipboard.writeText(text).then(function () {
+      alert("Copied: " + text);
+    }, function (err) {
+      alert("Failed to copy: " + err);
+    });
+  }
+</script>
+</body>
+
+
+<!-- Mirrored from codervent.com/maxton/demo/vertical-menu/index.html by HTTrack Website Copier/3.x [XR&CO'2014], Mon, 02 Jun 2025 07:55:57 GMT -->
+</html>
